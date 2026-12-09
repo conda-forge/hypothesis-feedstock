@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.170.34"
+  version: "6.170.35"
   maturin_min: 1.9.4
   maturin_max: '2.0'
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/h/hypothesis/hypothesis-${{ version }}.tar.gz
-  sha256: 8180a800a56ee6173c5e436ac7812753ff9c29a6a13636459ca69f1633973302
+  sha256: ba6e1e13d98e3eecf0459124ff5a8fc4661bc15c9b62b1c53dff619993b37eb9
 
 build:
   number: 0
