@@ -15,7 +15,7 @@ source:
   sha256: 5f77c923efcdcf832dfd61a952261052a248fa82b7c32cf39b975841c3f8881b
 
 build:
-  number: 0
+  number: 1
   skip: is_abi3 and not is_python_min
   script:
     env:
@@ -110,3 +110,4 @@ extra:
     - jochym
     - ocefpaf
     - tadeu
+    - lucascolley
